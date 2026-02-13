@@ -1,0 +1,21 @@
+# ninja log v5
+0	179	7926024476517134	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-mkdir	39f618f17d9a4280
+0	179	7926024476517134	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-mkdir	39f618f17d9a4280
+180	38230	7926024856869663	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-download	dfc8e72d43e4131f
+180	38230	7926024856869663	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-download	dfc8e72d43e4131f
+38231	41002	0	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-update	356bf561c75012da
+38231	41002	0	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-update	356bf561c75012da
+41003	41055	7926024885264391	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-patch	7f04cdde96c71b70
+41003	41055	7926024885264391	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-patch	7f04cdde96c71b70
+41055	41107	7926024885791031	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-configure	77bfaf71da97e7b6
+41055	41107	7926024885791031	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-configure	77bfaf71da97e7b6
+41108	41159	7926024886308971	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-build	a65d2fc9c22eaf8d
+41108	41159	7926024886308971	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-build	a65d2fc9c22eaf8d
+41159	41217	7926024886892313	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-install	6777a83f6d9ff8a2
+41159	41217	7926024886892313	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-install	6777a83f6d9ff8a2
+41217	41268	7926024887396863	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-test	316e3b62c8adb253
+41217	41268	7926024887396863	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-test	316e3b62c8adb253
+41268	41338	7926024888095600	CMakeFiles/oboe-populate-complete	2ffd5fdbab693655
+41268	41338	7926024888095600	oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-done	2ffd5fdbab693655
+41268	41338	7926024888095600	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/CMakeFiles/oboe-populate-complete	2ffd5fdbab693655
+41268	41338	7926024888095600	C:/Android/MetronmeApp/app/.cxx/Debug/3cvj3m6k/arm64-v8a/_deps/oboe-subbuild/oboe-populate-prefix/src/oboe-populate-stamp/oboe-populate-done	2ffd5fdbab693655

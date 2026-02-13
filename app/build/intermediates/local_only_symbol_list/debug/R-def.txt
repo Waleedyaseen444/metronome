@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+drawable circle_pulse
+drawable gradient_top
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id bpm_text
+id bubble_container
+id hint_text
+id main_button
+id pulse_1
+id pulse_2
+id pulse_3
+id status_container
+id status_text
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round

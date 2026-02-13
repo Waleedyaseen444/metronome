@@ -1,0 +1,34 @@
+{
+  "buildFiles": [
+    "C:\\Android\\MetronmeApp\\app\\src\\main\\cpp\\CMakeLists.txt",
+    "C:\\Android\\MetronmeApp\\app\\src\\main\\cpp\\oboe\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Android\\MetronmeApp\\app\\.cxx\\Debug\\4s6z6f12\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Android\\MetronmeApp\\app\\.cxx\\Debug\\4s6z6f12\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "metronome_engine::@6890427a1f51a3e7e1df": {
+      "artifactName": "metronome_engine",
+      "abi": "arm64-v8a",
+      "output": "C:\\Android\\MetronmeApp\\app\\build\\intermediates\\cxx\\Debug\\4s6z6f12\\obj\\arm64-v8a\\libmetronome_engine.so",
+      "runtimeFiles": []
+    },
+    "oboe::@0db0cf03f2959f768628": {
+      "artifactName": "oboe",
+      "abi": "arm64-v8a",
+      "output": "C:\\Android\\MetronmeApp\\app\\.cxx\\Debug\\4s6z6f12\\arm64-v8a\\oboe\\liboboe.a",
+      "runtimeFiles": []
+    }
+  }
+}

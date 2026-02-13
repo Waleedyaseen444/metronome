@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\Android\\MetronmeApp\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Android\\MetronmeApp\\app\\.cxx\\Debug\\5731445b\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Android\\MetronmeApp\\app\\.cxx\\Debug\\5731445b\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "metronome_engine::@6890427a1f51a3e7e1df": {
+      "artifactName": "metronome_engine",
+      "abi": "x86",
+      "output": "C:\\Android\\MetronmeApp\\app\\build\\intermediates\\cxx\\Debug\\5731445b\\obj\\x86\\libmetronome_engine.so",
+      "runtimeFiles": []
+    }
+  }
+}

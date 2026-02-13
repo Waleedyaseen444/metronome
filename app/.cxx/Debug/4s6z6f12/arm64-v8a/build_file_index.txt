@@ -1,0 +1,2 @@
+C:\Android\MetronmeApp\app\src\main\cpp\CMakeLists.txt
+C:\Android\MetronmeApp\app\src\main\cpp\oboe\CMakeLists.txt

@@ -1,0 +1,12 @@
+[
+{
+  "directory": "C:/Android/MetronmeApp/app/.cxx/Debug/5731445b/arm64-v8a",
+  "command": "C:\\Android\\SDK\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=aarch64-none-linux-android24 --sysroot=C:/Android/SDK/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dmetronome_engine_EXPORTS -isystem \"C:/Users/Waleed Yaseen/.gradle/caches/transforms-3/82d37ba7241aea00413f9f1c0c0f8464/transformed/oboe-1.10.0/prefab/modules/oboe/include\" -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\metronome_engine.dir\\native-lib.cpp.o -c C:\\Android\\MetronmeApp\\app\\src\\main\\cpp\\native-lib.cpp",
+  "file": "C:\\Android\\MetronmeApp\\app\\src\\main\\cpp\\native-lib.cpp"
+},
+{
+  "directory": "C:/Android/MetronmeApp/app/.cxx/Debug/5731445b/arm64-v8a",
+  "command": "C:\\Android\\SDK\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=aarch64-none-linux-android24 --sysroot=C:/Android/SDK/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dmetronome_engine_EXPORTS -isystem \"C:/Users/Waleed Yaseen/.gradle/caches/transforms-3/82d37ba7241aea00413f9f1c0c0f8464/transformed/oboe-1.10.0/prefab/modules/oboe/include\" -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\metronome_engine.dir\\AudioEngine.cpp.o -c C:\\Android\\MetronmeApp\\app\\src\\main\\cpp\\AudioEngine.cpp",
+  "file": "C:\\Android\\MetronmeApp\\app\\src\\main\\cpp\\AudioEngine.cpp"
+}
+]

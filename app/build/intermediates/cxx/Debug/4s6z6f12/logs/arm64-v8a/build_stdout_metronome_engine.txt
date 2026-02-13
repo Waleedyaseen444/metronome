@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Android\MetronmeApp\app\.cxx\Debug\4s6z6f12\arm64-v8a'
+ninja: no work to do.

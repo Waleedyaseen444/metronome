@@ -1,0 +1,1 @@
+C:\Android\MetronmeApp\app\src\main\cpp\CMakeLists.txt

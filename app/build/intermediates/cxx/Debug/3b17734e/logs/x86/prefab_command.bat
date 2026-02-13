@@ -1,0 +1,20 @@
+@echo off
+"D:\\Android\\jbr\\bin\\java" ^
+  --class-path ^
+  "C:\\Users\\Waleed Yaseen\\.gradle\\caches\\modules-2\\files-2.1\\com.google.prefab\\cli\\2.0.0\\f2702b5ca13df54e3ca92f29d6b403fb6285d8df\\cli-2.0.0-all.jar" ^
+  com.google.prefab.cli.AppKt ^
+  --build-system ^
+  cmake ^
+  --platform ^
+  android ^
+  --abi ^
+  x86 ^
+  --os-version ^
+  24 ^
+  --stl ^
+  c++_static ^
+  --ndk-version ^
+  25 ^
+  --output ^
+  "C:\\Users\\WALEED~1\\AppData\\Local\\Temp\\agp-prefab-staging9337846717267484693\\staged-cli-output" ^
+  "C:\\Users\\Waleed Yaseen\\.gradle\\caches\\transforms-3\\fd37c9e7f94c6954652be28a65c348f1\\transformed\\oboe-1.9.3\\prefab"

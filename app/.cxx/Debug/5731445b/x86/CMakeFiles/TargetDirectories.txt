@@ -1,0 +1,3 @@
+C:/Android/MetronmeApp/app/.cxx/Debug/5731445b/x86/CMakeFiles/metronome_engine.dir
+C:/Android/MetronmeApp/app/.cxx/Debug/5731445b/x86/CMakeFiles/edit_cache.dir
+C:/Android/MetronmeApp/app/.cxx/Debug/5731445b/x86/CMakeFiles/rebuild_cache.dir

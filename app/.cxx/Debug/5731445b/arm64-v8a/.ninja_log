@@ -1,0 +1,4 @@
+# ninja log v5
+4	1099	7925999135977242	CMakeFiles/metronome_engine.dir/native-lib.cpp.o	b998ffa7b4cdf683
+13	1133	7925999136304074	CMakeFiles/metronome_engine.dir/AudioEngine.cpp.o	5ad1726d0005b5f6
+1133	1301	7925999137961807	C:/Android/MetronmeApp/app/build/intermediates/cxx/Debug/5731445b/obj/arm64-v8a/libmetronome_engine.so	5a70eea2c503b256
